@@ -1,6 +1,6 @@
 # OLMo-2-0425-1B: ARC-AGI-3 Larger Game Set & Cognitive-Map Summary
 
-Last updated: 2026-12-07 18:14 UTC (auto-refreshed incrementally as runs finish).
+Last updated: 2026-12-07 19:17 UTC (auto-refreshed incrementally as runs finish).
 
 ## 1. Model, Hardware & Experimental Setup
 
@@ -58,7 +58,7 @@ Fitted via `scipy.optimize.curve_fit` (`analysis/cognitive-map-derisk/fit_kl_lea
 
 ## 4. ARC-AGI-3 Larger Game Set Results
 
-- **OLMo-2-0425-1B progress:** **6 / 75** runs completed (2 games with all 3 seeds, 2 games with ≥1 seed).
+- **OLMo-2-0425-1B progress:** **75 / 75** runs completed (25 games with all 3 seeds, 25 games with ≥1 seed).
 - **Random baseline progress:** **75 / 75** runs completed.
 - **Smoke test (`ls20-9607627b`, seed 0, 20 actions):** levels `0/7`, actions `20`, generated parse rate `80.0%`, output tokens `489` (reasoning `421`), wall time `8.95s`.
 
@@ -66,8 +66,8 @@ Fitted via `scipy.optimize.curve_fit` (`analysis/cognitive-map-derisk/fit_kl_lea
 
 | Arm | Runs Completed | Total Levels Solved | Mean Levels / Run | Mean Completion Fraction | Mean RHAE (0..1) | Games with ≥1 Level Solved | Mean Generated Parse Rate | Mean Non-Zero Grid Change Rate | Mean Output Tokens / Run | Mean Reasoning Tokens / Run | Mean Wall Time / Run (s) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| `OLMo-2-0425-1B` (completed) | 6 | 0 / 45 | 0.000 | 0.0000 | 0.0000 | 0 | 95.5% | 55.9% | 3414 | 2534 | 51.2 |
-| `uniform_random` (matched subset) | 6 | 0 / 45 | 0.000 | 0.0000 | 0.0000 | 0 | 0.0% | 92.6% | 0 | 0 | 0.2 |
+| `OLMo-2-0425-1B` (completed) | 75 | 0 / 549 | 0.000 | 0.0000 | 0.0000 | 0 | 97.4% | 66.2% | 3598 | 2568 | 53.8 |
+| `uniform_random` (matched subset) | 75 | 3 / 549 | 0.040 | 0.0067 | 0.0011 | 3 | 0.0% | 79.0% | 0 | 0 | 0.2 |
 | `uniform_random` (all 25x3) | 75 | 3 / 549 | 0.040 | 0.0067 | 0.0011 | 3 | 0.0% | 79.0% | 0 | 0 | 0.2 |
 
 ### Per-Game Breakdown (150 actions / run, 3 seeds)
@@ -78,29 +78,29 @@ Columns report OLMo-2-0425-1B across completed seeds alongside the matched unifo
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | `ls20` (`ls20-9607627b`) | `keyboard` | 7 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 92% | 100% | 2933 | 2350 | 44.5 |
 | `ar25` (`ar25-0c556536`) | `keyboard_click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 99% | 12% | 3896 | 2717 | 57.9 |
-| `lp85` (`lp85-305b61c3`) | `click` | 8 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `re86` (`re86-8af5384d`) | `keyboard_click` | 8 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `s5i5` (`s5i5-18d95033`) | `click` | 8 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `sb26` (`sb26-7fbdac44`) | `keyboard_click` | 8 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `sk48` (`sk48-d8078629`) | `keyboard_click` | 8 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `ft09` (`ft09-0d8bbf25`) | `` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `cd82` (`cd82-fb555c5d`) | `keyboard_click` | 6 | 0/3 | pending | 0.33 / 1 | pending | 0.0159 | pending | pending | pending | pending | pending |
-| `tr87` (`tr87-cd924810`) | `keyboard` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `m0r0` (`m0r0-492f87ba`) | `keyboard_click` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `tu93` (`tu93-0768757b`) | `keyboard_click` | 9 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `bp35` (`bp35-0a0ad940`) | `keyboard_click` | 9 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `cn04` (`cn04-2fe56bfb`) | `keyboard_click` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `dc22` (`dc22-fdcac232`) | `keyboard_click` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `g50t` (`g50t-5849a774`) | `keyboard` | 7 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `ka59` (`ka59-38d34dbb`) | `keyboard_click` | 7 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `lf52` (`lf52-271a04aa`) | `click` | 10 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `r11l` (`r11l-495a7899`) | `click` | 6 | 0/3 | pending | 0.33 / 1 | pending | 0.0033 | pending | pending | pending | pending | pending |
-| `sc25` (`sc25-635fd71a`) | `keyboard_click` | 6 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `sp80` (`sp80-589a99af`) | `keyboard_click` | 6 | 0/3 | pending | 0.33 / 1 | pending | 0.0086 | pending | pending | pending | pending | pending |
-| `su15` (`su15-1944f8ab`) | `click` | 9 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `tn36` (`tn36-ef4dde99`) | `click` | 7 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `vc33` (`vc33-5430563c`) | `click` | 7 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
-| `wa30` (`wa30-ee6fef47`) | `keyboard` | 9 | 0/3 | pending | 0.00 / 0 | pending | 0.0000 | pending | pending | pending | pending | pending |
+| `lp85` (`lp85-305b61c3`) | `click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 100% | 0% | 3822 | 2622 | 54.9 |
+| `re86` (`re86-8af5384d`) | `keyboard_click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 96% | 91% | 2744 | 2113 | 41.5 |
+| `s5i5` (`s5i5-18d95033`) | `click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 100% | 100% | 3763 | 2581 | 53.7 |
+| `sb26` (`sb26-7fbdac44`) | `keyboard_click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 97% | 4% | 3855 | 2684 | 59.0 |
+| `sk48` (`sk48-d8078629`) | `keyboard_click` | 8 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 99% | 7% | 3876 | 2717 | 57.2 |
+| `ft09` (`ft09-0d8bbf25`) | `` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 100% | 5% | 3811 | 2611 | 55.2 |
+| `cd82` (`cd82-fb555c5d`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.33 / 1 | 0.0000 | 0.0159 | 98% | 66% | 3908 | 2760 | 58.3 |
+| `tr87` (`tr87-cd924810`) | `keyboard` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 95% | 100% | 2639 | 2045 | 40.5 |
+| `m0r0` (`m0r0-492f87ba`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 96% | 48% | 3858 | 2757 | 59.1 |
+| `tu93` (`tu93-0768757b`) | `keyboard_click` | 9 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 95% | 100% | 2672 | 2069 | 39.8 |
+| `bp35` (`bp35-0a0ad940`) | `keyboard_click` | 9 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 94% | 100% | 4159 | 2981 | 67.1 |
+| `cn04` (`cn04-2fe56bfb`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 97% | 53% | 3897 | 2789 | 58.6 |
+| `dc22` (`dc22-fdcac232`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 100% | 60% | 3824 | 2651 | 55.9 |
+| `g50t` (`g50t-5849a774`) | `keyboard` | 7 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 94% | 75% | 2801 | 2220 | 43.0 |
+| `ka59` (`ka59-38d34dbb`) | `keyboard_click` | 7 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 99% | 65% | 3812 | 2646 | 55.3 |
+| `lf52` (`lf52-271a04aa`) | `click` | 10 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 96% | 100% | 4015 | 2882 | 62.4 |
+| `r11l` (`r11l-495a7899`) | `click` | 6 | 3/3 | 0.00 / 0 | 0.33 / 1 | 0.0000 | 0.0033 | 100% | 100% | 3729 | 2544 | 53.5 |
+| `sc25` (`sc25-635fd71a`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 99% | 72% | 3879 | 2723 | 57.5 |
+| `sp80` (`sp80-589a99af`) | `keyboard_click` | 6 | 3/3 | 0.00 / 0 | 0.33 / 1 | 0.0000 | 0.0086 | 98% | 100% | 3797 | 2665 | 56.0 |
+| `su15` (`su15-1944f8ab`) | `click` | 9 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 94% | 31% | 3959 | 2784 | 62.9 |
+| `tn36` (`tn36-ef4dde99`) | `click` | 7 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 100% | 100% | 3753 | 2573 | 54.4 |
+| `vc33` (`vc33-5430563c`) | `click` | 7 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 99% | 100% | 3766 | 2588 | 54.5 |
+| `wa30` (`wa30-ee6fef47`) | `keyboard` | 9 | 3/3 | 0.00 / 0 | 0.00 / 0 | 0.0000 | 0.0000 | 96% | 65% | 2782 | 2131 | 41.4 |
 
 ## 5. Caveats & Methodological Limitations
 
